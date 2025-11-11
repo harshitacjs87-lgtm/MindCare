@@ -1,0 +1,77 @@
+/* Dashboard container */
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(to bottom right, #a8edea, #fed6e3);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Dashboard card */
+.dashboard-card {
+  background-color: rgba(255, 255, 255, 0.95);
+  padding: 2.5rem 3.5rem;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  max-width: 500px;
+  width: 90%;
+}
+
+/* Title */
+.dashboard-card h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+}
+
+/* Subtitle */
+.dashboard-card p {
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+/* Button */
+.dashboard-card button {
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  background-color: #4c8bf5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 60%;
+}
+
+.dashboard-card button:hover {
+  background-color: #3a72d8;
+  transform: scale(1.03);
+}
+
+/* Emoji size tweak (optional) */
+.dashboard-card h1 span {
+  font-size: 1.6rem;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .dashboard-card {
+    padding: 2rem;
+    width: 90%;
+  }
+
+  .dashboard-card h1 {
+    font-size: 1.6rem;
+  }
+
+  .dashboard-card button {
+    width: 80%;
+  }
+}
